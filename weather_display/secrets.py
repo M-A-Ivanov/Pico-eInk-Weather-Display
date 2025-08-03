@@ -1,0 +1,4 @@
+WIFI_SSID = ""
+WIFI_KEY = ""
+WEATHER_API_KEY = ""
+OPENAI_API_KEY = ""
